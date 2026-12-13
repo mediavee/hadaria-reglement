@@ -157,7 +157,7 @@ En cas de sanction, votre grade vous sera retiré.
 
 L'utilisation de **logiciels de triche** est **strictement interdite** sur nos plateformes. Toute technique procurant un avantage déloyal ou modifiant le gameplay normal sera sanctionnée.
 
-**Avouer avoir triché** ou avoir tenté de contourner les vérifications entraînera également une sanction.
+**Tenter de contourner les vérifications** entraînera également une sanction. Les aveux sont traités dans la partie « Aveux de triche » ci-dessous.
 
 ### Règles sur le debounce time et autoclick 🖱️
 
@@ -170,6 +170,7 @@ Si votre autoclick pour farm est encore actif sur votre launcheur alors que vous
 
 Autorisé pour PvP :
 
+- Orbit
 - Feather
 - Badlion
 - Lunar
