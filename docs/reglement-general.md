@@ -35,6 +35,14 @@ Enfin, toute forme de publicité est interdite sur nos plateformes, sauf pour le
 !!! danger
     En cas de **non-respect** de ces règles, le youtubeur en question risque la perte de ses avantages.
 
+## 2.1 Dox, menaces et allusions
+Cette règle s'applique en jeu et sur le Discord du serveur.
+• Est considéré comme du dox : divulguer une information privée sur une personne (nom réel, adresse, ville, région, établissement scolaire, adresse IP, numéro de téléphone, photos, réseaux sociaux personnels…).
+• Sont sanctionnés de la même façon : la menace de dox, l'allusion à des informations privées et toute tentative d'intimidation de ce type.
+• Sanction : mute immédiat, dès qu'un membre du staff juge que le message relève du dox.
+• Entre amis : le dox reste interdit, même avec l'accord de la personne. Si vous êtes proches, ouvrez un ticket avec une preuve. Votre mute pourra être réduit.
+• Aucun mute lié au dox n'est levé, même après preuve. Il peut seulement être réduit.
+
 ---
 
 ## 3. Votre compte 👪
@@ -89,7 +97,6 @@ Chaque joueur a droit à un compte principal et un double compte, qui doit être
 
 - Les comportements nuisibles : pièges, portail du Nether, ...
 - Bugs de connexion : Usebug, freezemc, crash coo pour se sortir d'une situation difficile.
-- Prohibition du cheat : Aveux de cheat IG comme sur discord
 - Coffre de stockage : Bloquer des mobs avec des coffres incassable pour empêcher un pillage de mob
 - Piston : Toute utilisation de piston infini ou simple est formellement interdite (machines volantes incluses).
 - Sanction Anti-jeu : En fonction de la gravité ou de la répétition d'anti-jeu, un ban plus sévère peut être appliqué.
@@ -173,8 +180,7 @@ Autorisé pour PvP :
 
 Autorisé pour Farm et Pillage :
 
-- Cristal _(uniquement pillage)_
-- Orbit _(uniquement pillage)_
+- Orbit
 - CheatBreaker
 - Feather
 - Badlion
@@ -195,18 +201,19 @@ Autorisé pour Farm et Pillage :
 
 ### ❌ Mods et clients interdits
 
-Tout ce qui n'est pas dans ces listes est, par conséquent, interdit
+Tous les mods et HUD sont autorisés, à condition de ne pas être obfusqués et de ne donner aucun avantage déloyal (voir 8.1).
 
-Si vous utilisez un mod interdit ou un lanceur modifié ou interdit, aucune vérification supplémentaire n'est nécessaire pour vous bannir.
+**Mod obfusqué :** un mod dont le code est volontairement masqué est considéré comme un mod interdit. Si c'est constaté lors d'une vérification, le joueur est banni pour mod interdit.
+**Schematica :** autorisé, sauf la fonction printer.
+**Autoclick :** interdit en PvP. Autorisé en farm (basique, Alt Tab, sur les entités uniquement). Un autoclick de farm actif en PvP peut entraîner un ban sans vérification supplémentaire.
 
-!!! info
-    En cas de doute, contactez-nous via le support sur Discord : [discord.gg/hadaria](https://discord.gg/hadaria)
+Debounce time : autorisé.
 
 ### Vérification
 
-Aucun joueur ne peut vous demander de vérifier votre ordinateur.
+Seul un modérateur peut demander à vérifier votre PC. Il utilise le logiciel Echo et peut faire une vérification manuelle. Les services Windows doivent rester activés.
 
-Cependant, si un modérateur soupçonne un comportement suspect pouvant indiquer de la triche, il a le droit de vérifier votre launcher de jeu à l'aide du logiciel Echo. Il est en droit de vous faire passer une vérification manuelle. L'ensemble des services windows doivent être activés.
+Refus : refuser une vérification peut entraîner un ban. Se déconnecter, vider la corbeille, désactiver des services, débrancher une clé USB pendant la vérification ou avoir un scan Echo défaillant comptent comme un refus. Dans ce cas, aucune vérification n'est possible après le ban.
 
 ### Refus de vérification :
 
@@ -216,6 +223,17 @@ Cependant, si un modérateur soupçonne un comportement suspect pouvant indiquer
 - Désactiver ses services est considéré comme une entrave au processus sera également considéré comme un refus, rendant impossible toute vérification après un bannissement pour ce motif.
 - Si le scan Echo ne fonctionne pas, cela est considéré comme une entrave au processus et sera également considéré comme un refus, rendant impossible toute vérification après un bannissement pour ce motif.
 - Si un périphérique usb est débranché pendant le processus, cela est considéré comme une entrave au processus et sera également considéré comme un refus, rendant impossible toute vérification après un bannissement pour ce motif.
+
+### Aveux de triche
+La réduction de sanction pour aveux ne s'applique que pendant une vérification. Un aveu dans le chat ou en dehors d'une vérification ne réduit pas la sanction.
+
+Répondre « je cheat » ou un équivalent à une accusation dans le chat ne vaut pas un bannissement.
+
+Écrire plusieurs fois « je cheat » dans le chat, ou le répéter pour provoquer, troller ou faire perdre du temps au staff, peut être sanctionné.
+
+### Bannissement sur enregistrement
+
+Un enregistrement montrant clairement l'utilisation d'une triche peut entraîner un bannissement, après examen commun par le staff, sans vérification Echo préalable. L'enregistrement doit être complet, non monté, et permettre d'identifier le joueur.
 
 ---
 
@@ -260,9 +278,9 @@ Les transferts de compte sont possibles sur le serveur mais avec quelques subtil
 
 ## 11. Divers 📰
 
-Comme vu précédemment, contrairement aux autres membres du staff, seuls les **Administrateurs** ne sont pas forcés de suivre les sanctions prédéfinies.
+Le staff applique les sanctions prévues par le présent règlement.
 
-De plus, les **Administrateurs** se réservent le droit de bannir tout comportement qu'ils jugent néfaste à la communauté, aux membres du staff ou même au serveur.
+En cas de comportement grave mettant en danger le serveur ou ses joueurs, un administrateur peut prononcer une sanction plus lourde que celle prévue.
 
-Les **Administrateurs** s'efforcent à toujours vous offrir un plaisir de jeu croissant. De ce fait, toute décision prise par les Administrateurs ayant effectué un blacklist est incontestable.
+Les décisions de blacklist sont définitives.
 
