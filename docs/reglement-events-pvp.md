@@ -66,7 +66,7 @@ Un **enregistrement vidéo** (REC) est obligatoire lorsque **vous cassez des blo
 - Chaque leader peut demander jusqu'à 2 POVs de joueurs adverses jusqu'à 2h après un totem via un ticket Discord.
 - Le joueur concerné dispose de 24h pour envoyer sa POV dans le ticket.
 - La POV doit couvrir l'intégralité du cassage du Totem, du tick 0 jusqu'à la destruction de chaque bloc ( le rec doit être visible sans aucun bug).
-- Aucune POV ne pourra être demandée lors d'un Totem joué sans concurrence.
+- Aucune POV ne pourra être demandée lors d'un Totem joué sans concurrence ou en très peu nombre (moins de 15 ça ne compte pas).
 
 ---
 
